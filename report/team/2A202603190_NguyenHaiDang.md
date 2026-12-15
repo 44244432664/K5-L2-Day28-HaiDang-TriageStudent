@@ -20,7 +20,7 @@ Theo phân công, em phụ trách phần việc trên. Codex thực hiện phầ
 
 ### Theo dõi mốc chấm một lần
 
-CP05 có một thao tác sửa đã qua kiểm tra định dạng. Tag `fixes-d28` đánh dấu bản cục bộ đã chuẩn bị cho mốc phút 110. Hồ sơ CP06 gồm báo cáo nhóm, quyết định, PDF 5 slide và 5 báo cáo cá nhân. Khi xác nhận nộp, cần kiểm tag trên repo đích và quyền đọc của coach theo hướng dẫn của lớp. [Bảng sửa](../../ket-qua/fixes.csv) · [Quy định nộp](../../SUBMISSION.md)
+CP05 có một thao tác sửa đã qua kiểm tra định dạng. Tag `fixes-d28` đã được push và xác minh trên GitHub tại commit `b9a2b6c`, chứa đúng tệp sửa đã kiểm. Hồ sơ CP06 gồm báo cáo nhóm, quyết định, PDF 5 slide và 5 báo cáo cá nhân. Quyền đọc của coach và kết quả chấm vẫn cần được xác nhận theo hướng dẫn của lớp. [Bảng sửa](../../ket-qua/fixes.csv) · [Quy định nộp](../../SUBMISSION.md)
 
 ## 4. Bài học rút ra
 

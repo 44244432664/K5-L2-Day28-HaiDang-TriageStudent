@@ -47,3 +47,19 @@ python -m evalkit --metrics all --json
 Ghép cặp theo BEV IoU ≥ 0,3 trong từng frame, ưu tiên cặp có IoU cao nhất, mỗi hộp dùng tối đa một lần. Khi ghép, evalkit bỏ qua class. Recall và precision gộp dùng tổng TP của 5 sequence chia lần lượt cho tổng số hộp nhãn và tổng số hộp dự đoán.
 
 Trên từng track nhãn, IDSW tăng khi ID dự đoán khác ID ở lần khớp gần nhất, kể cả sau một khoảng mất khớp. Frag đếm số đoạn khớp sau đoạn đầu tiên của mỗi track.
+
+## Kiểm độ nhạy với ngưỡng IoU
+
+Đã chạy lại bằng Python 3.10.11 và NumPy 2.2.6 trong `.venv`. Ở IoU 0,3, số liệu gộp và theo từng sequence khớp các bảng trên. Giữ nguyên dữ liệu, cách khớp và cách gộp, chỉ tăng ngưỡng lên 0,5:
+
+```powershell
+.\.venv\Scripts\python.exe -m evalkit --metrics all --v1 --iou 0.5 --json
+.\.venv\Scripts\python.exe -m evalkit --metrics all --iou 0.5 --json
+```
+
+| Bản | Recall (TP / nhãn) | Precision (TP / dự đoán) | IDSW | Frag |
+| --- | ---: | ---: | ---: | ---: |
+| v1 | 82,13% (5598/6816) | 95,38% (5598/5869) | 48 | 221 |
+| v2 | 78,62% (5359/6816) | 94,47% (5359/5673) | 92 | 233 |
+
+Ở IoU 0,5, v2 khớp ít hơn 239 hộp, recall giảm 3,51 điểm phần trăm, IDSW tăng 44 và Frag tăng 12 so với v1. Ở IoU 0,3, mức giảm recall là 3,59 điểm phần trăm và IDSW tăng 45. Kết luận v2 suy giảm vẫn giữ ở cả hai ngưỡng; đây là kiểm độ nhạy của chỉ số, chưa phải bằng chứng quy nguyên nhân. Chênh lệch tính từ phân số gốc trước khi làm tròn.
