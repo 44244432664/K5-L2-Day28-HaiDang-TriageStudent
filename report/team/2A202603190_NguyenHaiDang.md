@@ -4,7 +4,7 @@
 
 - MSSV: 2A202603190
 - Nhóm: HaiDang (42)
-- Vai trò Day 28: P5 · Điều phối và bàn giao · CP01–CP06
+- Vai trò Day 28: P5 · Điều phối và bàn giao · CP01–CP07
 
 ## 2. Phần việc được phân công
 
@@ -20,7 +20,7 @@ Theo phân công, em phụ trách phần việc trên. Codex thực hiện phầ
 
 ### Theo dõi mốc chấm một lần
 
-CP05 có một thao tác sửa đã qua kiểm tra định dạng. Tag `fixes-d28` đã được push và xác minh trên GitHub tại commit `b9a2b6c`, chứa đúng tệp sửa đã kiểm. Hồ sơ CP06 gồm báo cáo nhóm, quyết định, PDF 5 slide và 5 báo cáo cá nhân. Quyền đọc của coach và kết quả chấm vẫn cần được xác nhận theo hướng dẫn của lớp. [Bảng sửa](../../ket-qua/fixes.csv) · [Quy định nộp](../../SUBMISSION.md)
+CP05 có một thao tác sửa đã qua kiểm tra định dạng. Tag `fixes-d28` đã được push và xác minh trên GitHub tại commit `b9a2b6c`, chứa đúng tệp sửa đã kiểm. Hồ sơ CP06 gồm báo cáo nhóm, quyết định, PDF 5 slide và 5 báo cáo cá nhân. Ở CP07, tag `nop-d28` đã được push và xác minh tại commit `71d2c49`, cùng bộ hồ sơ trên nhánh `main`; checklist sau khi xác minh được cập nhật tại commit `3ccc0b5`. Quyền đọc của coach và kết quả chấm vẫn cần được xác nhận theo hướng dẫn của lớp. [Bảng sửa](../../ket-qua/fixes.csv) · [Quy định nộp](../../SUBMISSION.md)
 
 ## 4. Bài học rút ra
 

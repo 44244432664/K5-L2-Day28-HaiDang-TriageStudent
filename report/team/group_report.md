@@ -8,7 +8,7 @@
 | Recall có trọng số | 7.231/8.658 (83,52%) | 6.762/8.658 (78,10%) | −5,42 điểm % |
 | Đổi ID (IDSW) | 49 | 94 | +45 lần |
 
-Ghép theo BEV IoU ≥ 0,3. Cả hai bản dùng trọng số 2 cho class 4–5 và 1 cho class 1–3 để đánh giá độ nhạy khi ưu tiên hai lớp này. Tử số là tổng trọng số hộp nhãn khớp, mẫu số là tổng trọng số mọi hộp nhãn. Mức giảm lớn hơn recall thường 1,82 điểm phần trăm, tính từ phân số gốc.
+Ghép theo BEV IoU ≥ 0,3. Cả hai bản dùng trọng số 2 cho class 4–5 và 1 cho class 1–3 để đánh giá độ nhạy khi ưu tiên hai lớp này. Tử số là tổng trọng số hộp nhãn khớp, mẫu số là tổng trọng số mọi hộp nhãn. Mức giảm lớn hơn recall thường 1,82 điểm phần trăm, tính từ phân số gốc. Khi tăng IoU lên 0,5, recall v2 vẫn thấp hơn v1 3,51 điểm phần trăm; kết luận suy giảm giữ nguyên ở cả hai ngưỡng ([kết quả kiểm độ nhạy](../../ket-qua/metrics_repro.md)).
 
 ## Phát hiện và ưu tiên
 
