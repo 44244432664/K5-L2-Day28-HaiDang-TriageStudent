@@ -5,11 +5,11 @@
 
 | STT | Họ tên | MSSV | Email | Bí danh | Vai trò |
 | --- | --- | --- | --- | --- | --- |
-| 1 | Cao Quang Linh | 2A202603050 |  | P1 | Trưởng guideline (chốt ngưỡng `thresholds.yaml`, ghi lý do từ phân bố) |
-| 2 | Đặng Minh Quân | 2A202603171 |  | P2 | Người chạy lệnh (`labkit`, `fusion_checks_l2.py`, giữ tên tệp) |
-| 3 | Đặng Quốc Thái | 2A202603166 |  | P3 | Trưởng nhật ký (`audit_log.csv`, giữ quỹ 30 lượt) |
-| 4 | Nguyễn Tuấn Hưng | 2A202603199 |  | P4 | Trưởng QC (`qc6.csv`, kiểm mỗi nhận định có một con số) |
-| 5 | Nguyễn Hải Đăng | 2A202603190 |  | P5 | Codebase |
+| 1 | Cao Quang Linh | 2A202603050 | caolinhcao12345@gmail.com | P1 | Trưởng guideline (chốt ngưỡng `thresholds.yaml`, ghi lý do từ phân bố) |
+| 2 | Đặng Minh Quân | 2A202603171 | minhquandl13@gmail.com | P2 | Người chạy lệnh (`labkit`, `fusion_checks_l2.py`, giữ tên tệp) |
+| 3 | Đặng Quốc Thái | 2A202603166 | quocthai290103@gmail.com | P3 | Trưởng nhật ký (`audit_log.csv`, giữ quỹ 30 lượt) |
+| 4 | Nguyễn Tuấn Hưng | 2A202603199 | hungnn91296@gmail.com | P4 | Trưởng QC (`qc6.csv`, kiểm mỗi nhận định có một con số) |
+| 5 | Nguyễn Hải Đăng | 2A202603190 | haidang453@gmail.com | P5 | Codebase |
 
 | Mã | Vai trò | Dẫn chặng | Việc chính |
 | --- | --- | --- | --- |
