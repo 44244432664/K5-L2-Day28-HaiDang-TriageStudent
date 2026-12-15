@@ -66,8 +66,9 @@ Theo xác nhận của nhóm, coach đã cho phép trên lớp dùng lượt ki�
 
 - [x] Đối chiếu đủ tệp T1–T6 theo [SUBMISSION.md](SUBMISSION.md), gồm 5 báo cáo cá nhân và PDF 5 slide. Gói `student_pack/`, tệp ZIP và `.venv/` nằm ngoài Git.
 - [x] Đã kiểm danh sách stage bằng `git diff --cached --name-only`: chỉ `cp.md`, `ket-qua/metrics_repro.md` và báo cáo cá nhân Nguyễn Hải Đăng; `git diff --cached --check` không báo lỗi. Người dùng đã cho phép push hồ sơ và các tag phù hợp.
-- [ ] Commit hồ sơ cuối trên cùng nhánh nộp, tạo và push tag `nop-d28`, rồi push nhánh nộp.
-- [ ] Mở tag `nop-d28` trên GitHub, kiểm đủ hồ sơ nhóm, báo cáo từng người và quyền đọc của coach.
+- [x] Hồ sơ cuối đã được commit tại `71d2c49`, gắn tag `nop-d28` và push cùng nhánh `main`. Đã xác minh ref trên GitHub trỏ đúng commit này. Các cập nhật trạng thái sau mốc nộp chỉ sửa checklist, không thay bộ kết quả tại tag.
+- [x] Đã đối chiếu đủ hồ sơ nhóm, 5 báo cáo cá nhân và PDF 5 slide tại commit của `nop-d28`. Tag `fixes-d28` trỏ `b9a2b6c`; tag `nop-d28` trỏ `71d2c49`. Nhánh `Linh` giữ nguyên tại `3228d1a`.
+- [ ] Điều phối xác nhận coach đọc được repo và các tag bằng tài khoản của coach; kiểm ref remote chưa xác nhận quyền truy cập của tài khoản đó.
 
 ## CP08 · Trình bày và hoàn tất phần cá nhân | cả nhóm
 
