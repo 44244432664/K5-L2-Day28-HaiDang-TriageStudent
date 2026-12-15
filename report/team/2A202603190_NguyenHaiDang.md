@@ -25,3 +25,17 @@ CP05 có một thao tác sửa đã qua kiểm tra định dạng. Tag `fixes-d2
 ## 4. Bài học rút ra
 
 Một tệp có mặt trên máy, một tệp qua kiểm tra và một tệp coach đọc được là ba trạng thái có bằng chứng khác nhau. Việc ghi riêng các trạng thái giúp người nhận bàn giao biết chính xác còn phải kiểm gì, nhất là khi tag sửa nhãn chỉ được chấm một lần.
+
+## 5. Exit ticket
+
+**Câu 1. Phép đo nào giúp phân biệt lỗi nhãn với lỗi mô hình khi cùng xuất hiện một episode miss?**
+
+Trước khi chuyển một lỗi miss cho đội nhãn, em sẽ đo tỉ lệ điểm của cụm vật thể nằm trong hộp nhãn ở các frame kế cận và trong đoạn lỗi. Nếu tỉ lệ duy trì cao khi v2 bỏ sót, em chuyển cho đội mô hình. Nếu cụm điểm của vật nằm nhất quán ngoài hộp, em chuyển cho đội nhãn kiểm vị trí.
+
+**Câu 2. Vì sao dùng episode làm đơn vị phân tích? Trong mẫu của nhóm, đếm theo frame cho kết luận nào khác?**
+
+Trong mẫu, 17 episode đổi ID tương ứng 17 lượt frame lỗi, còn 5 episode sai kích thước tương ứng 36 lượt. Chia việc theo số lượt frame sẽ đặt sai kích thước lên trước dù đổi ID có nhiều sự cố riêng cần xem hơn. Chia theo episode cũng giữ trọn diễn biến của một sự cố cho người phụ trách.
+
+**Câu 3. Kết luận nào của nhóm còn chưa chắc chắn và phép đo nào giúp kiểm chứng?**
+
+Em chưa chắc kết luận ưu tiên sửa class 5 sẽ giữ nguyên ngoài 5 sequence của buổi lab. Em sẽ đo lại recall class 5 và IDSW trên một tập sequence độc lập bằng cùng giao thức CP02, ghi cả tử số và mẫu số để kiểm tra mức suy giảm có lặp lại trước khi chốt Release.

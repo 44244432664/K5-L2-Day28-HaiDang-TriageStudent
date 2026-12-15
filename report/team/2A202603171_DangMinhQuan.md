@@ -25,3 +25,17 @@ Mẫu v2 có 24 mục nghi do mô hình, 13 do nhãn, 3 do cảm biến và 0 do
 ## 4. Bài học rút ra
 
 Đơn vị đếm quyết định ý nghĩa của kết quả. Một episode có thể kéo dài nhiều frame, trong khi recall đếm hộp theo frame và mẫu 40 ưu tiên một số loại lỗi. Vì vậy, dùng 24/40 để chia phần suy giảm recall cho mô hình sẽ đánh đồng hai đơn vị đo.
+
+## 5. Exit ticket
+
+**Câu 1. Phép đo nào giúp phân biệt lỗi nhãn với lỗi mô hình khi cùng xuất hiện một episode miss?**
+
+Em sẽ đo tỉ lệ frame mà hộp nhãn bao được cụm điểm của cùng vật trước, trong và sau lỗi. Nếu cụm điểm vẫn nằm trong hộp suốt đoạn v2 mất dấu, em nghi mô hình. Nếu tỉ lệ giảm đúng lúc hộp nhãn nhảy vị trí còn cụm điểm di chuyển liên tục, em nghi nhãn.
+
+**Câu 2. Vì sao dùng episode làm đơn vị phân tích? Trong mẫu của nhóm, đếm theo frame cho kết luận nào khác?**
+
+Có 5 episode sai kích thước và 17 episode đổi ID. Cộng theo frame lỗi trong từng episode thì sai kích thước chiếm 36 lượt, nhiều hơn 17 lượt đổi ID. Một hộp sai kích thước kéo dài có thể tạo nhiều lượt lỗi nhưng chỉ cần một lần điều tra nguyên nhân.
+
+**Câu 3. Kết luận nào của nhóm còn chưa chắc chắn và phép đo nào giúp kiểm chứng?**
+
+Em chưa chắc có thể loại trừ lỗi quy trình từ kết quả 0/40 mục gán PRC. Em sẽ so số track cùng phát sinh lỗi trên mỗi frame gần và xa khoảng đứt trong cùng sequence, rồi kiểm timestamp và độ lệch frame ở những thời điểm số track lỗi tăng đột biến.

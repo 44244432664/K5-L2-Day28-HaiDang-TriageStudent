@@ -25,3 +25,17 @@ Hai phiên bản được ghép với cùng 6.816 hộp nhãn ở ngưỡng BEV 
 ## 4. Bài học rút ra
 
 Cách kiểm hữu ích nhất ở chặng này là cộng các lát của cùng một tiêu chí để khôi phục tử số và mẫu số CP02. Khi đánh giá bản sửa của detector, em sẽ giữ nguyên phép ghép và so từng hộp class 5 trên cùng frame. Cách đó phân biệt được hộp mất khớp với hộp mới khớp mà số giảm ròng đã gộp lại.
+
+## 5. Exit ticket
+
+**Câu 1. Phép đo nào giúp phân biệt lỗi nhãn với lỗi mô hình khi cùng xuất hiện một episode miss?**
+
+Em sẽ đo độ lệch giữa tâm hộp nhãn và tâm cụm điểm của vật qua các frame v2 bỏ sót. Nếu độ lệch nhỏ, ổn định và v1 vẫn khớp ở đúng những frame ấy, em nghi lỗi v2. Nếu cụm điểm tiếp tục trên một quỹ đạo còn hộp nhãn lệch dần khỏi đó, em sẽ kiểm lại nhãn.
+
+**Câu 2. Vì sao dùng episode làm đơn vị phân tích? Trong mẫu của nhóm, đếm theo frame cho kết luận nào khác?**
+
+Trong mẫu nhóm 42, đổi ID đứng đầu khi đếm episode (17/40), còn bỏ sót đứng thứ hai (13/40). Cộng theo số frame lỗi trong từng episode thì bỏ sót đứng đầu với 63/138 lượt, còn đổi ID có 17/138. Đếm episode cho biết số đợt sự cố; độ dài của một đợt không làm tăng số lần điều tra nguyên nhân.
+
+**Câu 3. Kết luận nào của nhóm còn chưa chắc chắn và phép đo nào giúp kiểm chứng?**
+
+Class 5 mất ròng 210 hộp khớp, nhưng em chưa chắc bao nhiêu do v2 bỏ sót vật nhìn rõ. Em sẽ ghép từng hộp class 5 giữa hai bản theo sequence, frame và ID nhãn, đếm riêng hai chiều mất khớp và mới khớp, rồi kiểm độ phủ LiDAR ở nhóm mất khớp.

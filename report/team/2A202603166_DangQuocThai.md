@@ -25,3 +25,17 @@ Tệp cuối có một dòng `delete_label`. Bộ đọc CSV và bộ kiểm tra
 ## 4. Bài học rút ra
 
 Kết quả 1/1 xác nhận tệp có thể áp dụng đúng định dạng. Câu hỏi về chất lượng nhãn vẫn cần đối chiếu bằng chứng che khuất và điểm coach trả về. Vì vậy đề xuất dành cho bộ nhãn sequence 04 là Hold. [Điều kiện xem xét lại](../../ket-qua/decision.md)
+
+## 5. Exit ticket
+
+**Câu 1. Phép đo nào giúp phân biệt lỗi nhãn với lỗi mô hình khi cùng xuất hiện một episode miss?**
+
+Em sẽ so số điểm LiDAR trong hộp nghi dư với các hộp gần đó ở cùng frame. Ở sequence 04, cả 5/5 hộp của đoạn nghi dư có 0 điểm, còn 6 hộp đối chứng có trung vị 895 điểm. Kết quả này khiến em nghi nhãn và cần kiểm che khuất. Nếu vật có cụm điểm rõ nằm ổn định trong hộp mà v2 bỏ sót, em sẽ ưu tiên kiểm detector.
+
+**Câu 2. Vì sao dùng episode làm đơn vị phân tích? Trong mẫu của nhóm, đếm theo frame cho kết luận nào khác?**
+
+Ba episode dương tính giả (FP) tạo ra 13 lượt frame lỗi trong mẫu. Đếm theo frame có thể khiến nhóm tưởng phải điều tra 13 sự cố riêng. Đếm theo episode cho thấy có 3 đoạn cần xem lại, mỗi đoạn giữ được diễn biến của cùng track để quyết định có thiếu nhãn hay không.
+
+**Câu 3. Kết luận nào của nhóm còn chưa chắc chắn và phép đo nào giúp kiểm chứng?**
+
+Em chưa chắc đoạn 5 hộp rỗng điểm là nhãn dư. Em sẽ đo khoảng cách tới cụm điểm chắn trên đường nhìn từ cảm biến tới hộp, rồi kiểm quỹ đạo của vật ở hai đầu đoạn. Nếu có vật chắn và quỹ đạo nối tiếp hợp lý, em sẽ xem lại đề xuất xóa.

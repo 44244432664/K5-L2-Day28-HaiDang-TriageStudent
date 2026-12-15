@@ -25,3 +25,17 @@ Báo cáo chọn trọng số 2 cho class 4–5 và 1 cho ba class còn lại đ
 ## 4. Bài học rút ra
 
 Điều dễ diễn giải quá mức là gán 24/40 episode nghi do mô hình thành 60% phần recall bị mất. Bằng chứng đủ mạnh để ưu tiên sửa class 5 là so sánh 441/522 với 231/522 trên cùng tập nhãn. Việc chia mức giảm cho bốn nguyên nhân cần thêm phép so theo từng hộp và frame.
+
+## 5. Exit ticket
+
+**Câu 1. Phép đo nào giúp phân biệt lỗi nhãn với lỗi mô hình khi cùng xuất hiện một episode miss?**
+
+Em sẽ đo độ lệch giữa tâm nhãn và cụm điểm LiDAR ở các frame ngay trước và trong episode miss. Nếu nhãn bám sát cụm điểm khi v2 mất khớp, em nghi detector. Nếu độ lệch tăng đột ngột trong khi cụm điểm vẫn di chuyển đều, em sẽ ghi giả thuyết nhãn sai vị trí.
+
+**Câu 2. Vì sao dùng episode làm đơn vị phân tích? Trong mẫu của nhóm, đếm theo frame cho kết luận nào khác?**
+
+Đổi ID phổ biến nhất nếu báo cáo theo episode, với 17/40 so với 13/40 đợt bỏ sót. Bỏ sót lại ảnh hưởng nhiều lượt frame hơn, với 63/138 so với 17/138 lượt đổi ID. Đếm theo episode phù hợp khi báo số sự cố cần phân tích nguyên nhân. Số lượt frame bổ sung thông tin về thời gian lỗi kéo dài.
+
+**Câu 3. Kết luận nào của nhóm còn chưa chắc chắn và phép đo nào giúp kiểm chứng?**
+
+Em chưa chắc mức giảm recall có trọng số 5,42 điểm phần trăm đại diện cho mức ảnh hưởng khi triển khai. Em sẽ tính lại trên cùng các cặp hộp với những bộ trọng số do đội sử dụng đề xuất, rồi so mức giảm và thứ tự ưu tiên sửa. Cách này cho biết kết luận nhạy thế nào với việc ưu tiên class 4–5.
