@@ -1,7 +1,7 @@
 # Thành viên và phân công · Day 28
 
-- Tên nhóm
-- Mã nhóm dùng cho evalkit và giao diện
+- Tên nhóm HaiDang
+- Mã nhóm dùng cho evalkit và giao diện '42'
 
 | STT | Họ tên | MSSV | Email | Bí danh | Vai trò |
 | --- | --- | --- | --- | --- | --- |
@@ -18,6 +18,8 @@
 | P3 | Trưởng nhật ký | cả buổi | Giữ `audit_log.csv` và quỹ 30 lượt |
 | P4 | Trưởng QC | cả buổi | Giữ `qc6.csv` và kiểm mỗi nhận định có một con số |
 | P5 | Codebase | cả buổi | Phụ trách codebase và triển khai |
+
+Trong lab Day 28, P1 phụ trách đánh giá (T2–T3), P2 phụ trách phân loại (T4), P3 phụ trách sửa nhãn (T5), P4 phụ trách báo cáo (T6) và P5 điều phối các mốc nộp.
 
 P1 chốt guideline, P2 chạy lệnh, P3 giữ nhật ký, P4 kiểm tra QC và P5 phụ trách codebase. Ở T4, chia 40 episode cho cả nhóm và phản biện chéo ít nhất 5 episode của người khác mỗi người.
 
