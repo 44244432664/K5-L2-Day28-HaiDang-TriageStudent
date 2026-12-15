@@ -3,18 +3,22 @@
 - Tên nhóm
 - Mã nhóm dùng cho evalkit và giao diện
 
-| Họ và tên | MSSV | Vai trò | Phần việc |
-| --- | --- | --- | --- |
-| | | | |
+| STT | Họ tên | MSSV | Email | Bí danh | Vai trò |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Cao Quang Linh | 2A202603050 |  | P1 | Trưởng guideline (chốt ngưỡng `thresholds.yaml`, ghi lý do từ phân bố) |
+| 2 | Đặng Minh Quân | 2A202603171 |  | P2 | Người chạy lệnh (`labkit`, `fusion_checks_l2.py`, giữ tên tệp) |
+| 3 | Đặng Quốc Thái | 2A202603166 |  | P3 | Trưởng nhật ký (`audit_log.csv`, giữ quỹ 30 lượt) |
+| 4 | Nguyễn Tuấn Hưng | 2A202603199 |  | P4 | Trưởng QC (`qc6.csv`, kiểm mỗi nhận định có một con số) |
+| 5 | Nguyễn Hải Đăng | 2A202603190 |  | P5 | Codebase |
 
 | Mã | Vai trò | Dẫn chặng | Việc chính |
 | --- | --- | --- | --- |
-| P1 | Trưởng đánh giá | T2–T3 (10–45′) | Chạy `evalkit`, giữ `metrics_repro.md` và `slices.md`; mọi số đều có tử số và mẫu số |
-| P2 | Trưởng phân loại | T4 (45–90′) | Giữ `triage.json`; mỗi nguyên nhân gốc có bằng chứng bằng số |
-| P3 | Trưởng sửa nhãn | T5 (90–110′) | Giữ `fixes.csv`; mỗi thao tác sửa có bằng chứng LiDAR ghi kèm |
-| P4 | Trưởng báo cáo | T6 (110–135′) | Giữ `report/team/group_report.md`, `decision.md`, `present.pdf` |
-| P5 | Điều phối | cả buổi | Giữ giờ, kiểm mốc nộp và tag, giữ quy tắc bảo mật dữ liệu |
+| P1 | Trưởng guideline | cả buổi | Chốt ngưỡng trong `thresholds.yaml` và ghi lý do từ phân bố |
+| P2 | Người chạy lệnh | cả buổi | Chạy `labkit`, `fusion_checks_l2.py` và giữ tên tệp |
+| P3 | Trưởng nhật ký | cả buổi | Giữ `audit_log.csv` và quỹ 30 lượt |
+| P4 | Trưởng QC | cả buổi | Giữ `qc6.csv` và kiểm mỗi nhận định có một con số |
+| P5 | Codebase | cả buổi | Phụ trách codebase và triển khai |
 
-Trưởng đánh giá dẫn cả T2 và T3. Nhóm 5 người có Điều phối riêng. Nhóm 4 người giao Trưởng sửa nhãn kiêm Điều phối. Ở T4, chia 40 episode cho cả nhóm và phản biện chéo ít nhất 5 episode của người khác mỗi người.
+P1 chốt guideline, P2 chạy lệnh, P3 giữ nhật ký, P4 kiểm tra QC và P5 phụ trách codebase. Ở T4, chia 40 episode cho cả nhóm và phản biện chéo ít nhất 5 episode của người khác mỗi người.
 
 Điền tệp này trước phút 10. Dùng mã nhóm 2–24 ký tự gồm chữ in hoa không dấu, số, dấu - hoặc _. Giữ nguyên mã đến lúc nộp. Từng thành viên ghi phần đóng góp và điều đã học vào [mẫu báo cáo cá nhân](templates/individual_report.md).
